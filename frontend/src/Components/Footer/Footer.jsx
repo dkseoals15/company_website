@@ -88,7 +88,7 @@ const Footer = () => {
               <li>강원도 춘천시</li>
               <li>퇴계동 행촌로32번길 5-6 1층</li>
               <li>전화번호 : 010-3023-7201</li>
-              <li>이메일 : eoals854@naver.com</li>
+              <li>이메일 : aa88491231@gmail.com</li>
             </ul>
           </div>
 
